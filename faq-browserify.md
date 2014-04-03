@@ -22,6 +22,7 @@ module.exports = function(selector) {
 };
 ```
 Running app.js through browserify would:
+
 1. See that `app.js` requires `hideElement.js`
 2. See that `hideElement.js` requires a module called `jquery`
 3. Bundle together jQuery, hideElement.js, and app.js
