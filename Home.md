@@ -1,4 +1,4 @@
-# Gulp + Browserify: The Missing FAQ
+<!-- --- title: New Gulp + Browserify: The Missing FAQ -->
 
 >**TLDR:** Check out my [Gulp + Browserify starter repo](https://github.com/greypants/gulp-starter). It handles every scenario I've encountered in the last few months.
 
