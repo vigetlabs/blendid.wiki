@@ -1,4 +1,3 @@
-## What is `package.json`?
 If you're familiar with ruby, it's pretty much a like a Gemfile. It contains the dependency lists used when running `npm install`. It also can contains some configuration and data about your app.
 ```json
 {
