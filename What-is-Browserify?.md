@@ -1,4 +1,3 @@
-# What is Browserify?
 Browserify (in the simplest use case) looks at a single JavaScript file, and follows the `require` dependency tree, and bundles them into a new file. It does this using the Common JS `require` pattern, just like Node. In fact, this lets you use node packages in the browser!
 
 > "Browserify lets you require('modules') in the browser by bundling up all of your dependencies."
