@@ -1,4 +1,3 @@
-## What is Gulp?
 gulpjs.com sums it up pretty well. It's like Grunt in a lot of ways, but is faster, and (for me at least) easier to use. Check out [the docs](https://github.com/gulpjs/gulp/tree/master/docs) to get started.
 
 Basically, you create a `gulpfile.js` file in the root of your project, and define some tasks within it. A basic `gulpfile` might look something like this:
