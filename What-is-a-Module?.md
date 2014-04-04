@@ -1,4 +1,3 @@
-## What is a Module?
 Confused about this `module.exports = ...` business? This is an implementation of the Common JS modules spec. If you're familiar with RequireJS, which is an implementation of the AMD module spec, it's the same idea— just a different (I think nicer) syntax. Modules are way to organize your code into reusable modules that other modules can `require`. Each file you create should export some code you want to make accessible to whatever module `require`s it. This can be anything—a function, a string, array, etc.
 
 ##### AMD / RequireJS (for reference only)
