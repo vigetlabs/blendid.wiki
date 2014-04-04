@@ -27,6 +27,3 @@ var gulp = require('./gulp')([
 gulp.task('build', ['browserify', 'compass', 'images']);
 gulp.task('default', ['build', 'watch', 'serve', 'open']);
 ```
-
-### Break it down.
-![](gulpfile.png)
