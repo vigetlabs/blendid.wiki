@@ -1,4 +1,4 @@
-If you're familiar with ruby, it's pretty much a like a Gemfile. It contains the dependency lists used when running `npm install`. It also can contains some configuration and data about your app.
+A `package.json` file contains meta data about your app or module. Most importantly, it includes the list of dependencies to install from npm when running `npm install`. If you're familiar with Ruby, it's similar to a Gemfile. Browserify also uses this file for some configuration. 
 ```json
 {
 	"devDependencies": {
@@ -11,3 +11,5 @@ If you're familiar with ruby, it's pretty much a like a Gemfile. It contains the
 	}
 }
 ```
+
+The docs (as they relate to releasing modules through NPM): https://www.npmjs.org/doc/json.html
