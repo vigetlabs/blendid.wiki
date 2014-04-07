@@ -14,4 +14,4 @@ var _ = require('underscore');
 _.random(0, 9000);
 ```
 
-Every module saved to your node_modules folder is `require`-able in your JavaScript modules via Node or Browserify. 
+Every module saved to your `node_modules` folder is `require`-able in your JavaScript modules via Node or Browserify. 
