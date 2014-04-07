@@ -5,7 +5,7 @@
 
 [Browserify](browserify.org) (in the simplest use case) looks at a single JavaScript file, and follows the `require` dependency tree, and bundles them into a new file. It does this using the Common JS `require` pattern, just like Node, and enables you to `require` packages installed via NPM! You can use Browserify on the command line, or use its API in Node (Gulp in this case).
 
-Here is a contrived example:
+#### Basic API example with Gulp
 
 **app.js**
 ```js
@@ -22,7 +22,7 @@ module.exports = function(selector) {
 };
 ```
 
-#### Basic Usage with Gulp
+**gulpfile.js**
 ```js
 var browserify = require('browserify');
 var gulp = require('gulp');
