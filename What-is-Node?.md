@@ -1,7 +1,4 @@
-Essentially, Node busts JavaScript out of its traditional Front-End-only box. It gives us tools to do some really cool stuff - like run a server, access the file system and run command line scripts.
+Node busts JavaScript out of its traditional Front-end, Browser-only box. It gives us tools to do some really cool stuff like run command line scripts, create server, access the file system, and [fly drones](http://nodecopter.com/). Node is Gulp's Arc Reactor.
 
-> "It's javascript outside of the browser." - Tommy Marshall
-
- Gulp is powered by Node.
-
-**Check out the docs: http://nodejs.org/api/**
+Check it: http://nodejs.org
+The docs: http://nodejs.org/api/
