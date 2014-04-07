@@ -3,7 +3,7 @@
 >\- *[Browserify.org](http://browserify.org/)*
 
 
-[Browserify](browserify.org) (in the simplest use case) looks at a single JavaScript file, and follows the `require` dependency tree, and bundles them into a new file. It does this using the Common JS `require` pattern, just like Node, and enables you to `require` packages installed via NPM! You can use Browserify on the command line, or use its API in Node (Gulp in this case).
+[Browserify](browserify.org) (in the simplest use case) looks at a single JavaScript file, and follows the `require` dependency tree, and bundles them into a new file. It does this using the Common JS `require` pattern, just like Node, and enables you to `require` packages installed via NPM! You can use Browserify on the command line, or use its API in Node (using Gulp in this case).
 
 #### Basic API example with Gulp
 
