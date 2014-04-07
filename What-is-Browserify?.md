@@ -1,8 +1,9 @@
-[Browserify](browserify.org) (in the simplest use case) looks at a single JavaScript file, and follows the `require` dependency tree, and bundles them into a new file. It does this using the Common JS `require` pattern, just like Node. In fact, this lets you use node packages in the browser!
-
 > "Browserify lets you require('modules') in the browser by bundling up all of your dependencies."
 
 >\- *[Browserify.org](http://browserify.org/)*
+
+
+[Browserify](browserify.org) (in the simplest use case) looks at a single JavaScript file, and follows the `require` dependency tree, and bundles them into a new file. It does this using the Common JS `require` pattern, just like Node, and enables you to `require` packages installed via NPM! You can use Browserify on the command line, or use its API in Node (Gulp in this case).
 
 Here is a contrived example:
 
@@ -20,8 +21,23 @@ module.exports = function(selector) {
 	return $(selector).hide();
 };
 ```
-Running app.js through browserify would:
+
+#### Basic Usage with Gulp
+```js
+var browserify = require('browserify');
+var gulp = require('gulp');
+var source = require('vinyl-source-stream');
+
+gulp.task('browserify', function() {
+	browserify('./src/javascript/app.js').bundle()
+		// vinyl-source-stream makes the bundle compatible with gulp
+		.pipe(source('bundle.js')) // Desired filename
+		// Output the file
+		.pipe(gulp.dest('./build/'));
+});
+```
+Running `app.js` through `browserify()` would:
 
 1. See that `app.js` requires `hideElement.js`
 2. See that `hideElement.js` requires a module called `jquery`
-3. Bundle together jQuery, hideElement.js, and app.js
+3. Bundle together jQuery, hideElement.js, and app.js into one file.
