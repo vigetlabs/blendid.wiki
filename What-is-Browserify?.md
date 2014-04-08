@@ -29,7 +29,7 @@ var gulp = require('gulp');
 var source = require('vinyl-source-stream');
 
 gulp.task('browserify', function() {
-	browserify('./src/javascript/app.js').bundle()
+	return browserify('./src/javascript/app.js').bundle()
 		// vinyl-source-stream makes the bundle compatible with gulp
 		.pipe(source('bundle.js')) // Desired filename
 		// Output the file
