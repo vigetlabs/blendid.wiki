@@ -36,11 +36,11 @@ The first time you `require('someModule')`, that instance gets cached, and each 
 
 If you're referencing a module installed to your `node_modules` folder, you can reference the name directly.
 ```js
-require('backbone')
+var Backbone = require('backbone');
 ```
 If you want to require a regular file in your tree, use a relative path, starting with `./`.
 ```
-require('./views/base')
+var BaseView = require('./views/base');
 ```
 
 By default, you can omit `.js`, `.node`, and `.json` extensions. If you're using Browserify, you can use the `extensions` option to add to this list. I recommend looking through the [Node Module Documentation](http://nodejs.org/api/modules.html) to understand the different way requires can be resolved. Also check out [globals](http://nodejs.org/api/globals.html).
