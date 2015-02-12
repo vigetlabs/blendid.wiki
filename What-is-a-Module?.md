@@ -39,7 +39,7 @@ If you're referencing a module installed to your `node_modules` folder, you can 
 var Backbone = require('backbone');
 ```
 If you want to require a regular file in your tree, use a relative path, starting with `./`.
-```
+```js
 var BaseView = require('./views/base');
 ```
 
