@@ -12,4 +12,4 @@ A `package.json` file contains meta data about your app or module. Most importan
 }
 ```
 
-The docs (as they relate to releasing modules through NPM): https://www.npmjs.org/doc/json.html
+The docs (as they relate to releasing modules through NPM): https://docs.npmjs.com/files/package.json
