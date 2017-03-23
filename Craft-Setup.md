@@ -23,3 +23,5 @@ In order to have BrowserSync to start watching your templates folder use the [`f
     
     files: "./craft/templates/**/*"
 
+## Image assets
+Since CraftCMS handles images and Blendid only copies these files from one directory to another by default you can safely set the `images` object in `task-config.js` to `false`.
