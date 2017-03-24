@@ -1,5 +1,5 @@
 # Using Blendid with [CraftCMS](https://craftcms.com/docs/introduction)
-I'm putting together all the information that I've found from the repo about using Blendid with Craft. This is just an example of what worked for me. If you have alternative methods of using Blendid with Craft please add them so we can all use them!
+I'm putting together all the information that I've found from the repo about using Blendid with Craft. This is just an example of what worked for me so far, and is still a work in progress with some issues(#403). If you have alternative methods of using Blendid with Craft please add them so we can all use them!
 
 ## Blendid init considerations
 Upon running `yarn run blendid` Blendid will clobber the contents of the destination directory set in the  `dest` object in your `config/path-config.json` file, which by default is set to the `public/` directory. Since Craft uses `public` to store some files that don't need to be processed you will need to configure Blendid to work around this. 
@@ -35,6 +35,7 @@ In order to have BrowserSync to start watching your templates folder use the [`f
 If you'd like to use Blendid's [static task](https://github.com/vigetlabs/gulp-starter/tree/blendid#static) to transfer files untouched into a directory create a subdirectory in `dyn/` and set your the static destination object to match. Since Blendid will be leaving the files in the `parent/` directory alone I usually just delete this object from `path-config.json` and set the `static` object to false in `task-config.js`.
 
 #### Setting the javascripts destination
+*Note: There is an issue with js not being watched. #403. Working on sorting this out.
 Set the javascripts destination object as `"dest": "js"` . 
 
 #### Setting the stylesheets destination
