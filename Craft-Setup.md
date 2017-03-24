@@ -51,7 +51,7 @@ Blendid simply copies the font files from the configured source into the destina
 #### Icons
 If you'd like to use Blendid's icon processing functionality create an `icons` subdirectory in the `dyn` directory and set the destination to `"dest": "icons". Otherwise, delete the `icons` object in `path-config.json` and set the `icons` object in `task-config.json` to false. 
 
-## Asset revisions(from the [Readme](https://github.com/vigetlabs/gulp-starter/blob/blendid/extras/craft/ASSETS-README.md)
+## Asset revisions(from the [Readme](https://github.com/vigetlabs/gulp-starter/blob/blendid/extras/craft/ASSETS-README.md))
 Use the [Gulp Rev Craft Plugin](https://github.com/vigetlabs/gulp-starter/tree/blendid/extras/craft) to include the proper gulp-revisioned version of an asset in your Twig templates. 
 
 ### Installing the plugin
