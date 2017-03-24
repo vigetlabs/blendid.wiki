@@ -21,7 +21,7 @@ It is recommended to create a subdirectory within public and designate it as Ble
         |   `-- img
         `-- Other Craft Files We Don't Want To Clobber...
 
-#### Set the destination directory
+#### Set the destination directory:
     "dest": "./public/assets/dyn",
 
 #### Watching templates:
