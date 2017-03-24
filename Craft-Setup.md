@@ -29,7 +29,7 @@ It is recommended to create a subdirectory within public and designate it as Ble
  CraftCMS will be handling our need for html template processing. Stop Blendid from processing HTML files by first changing the `html` configuration in `config/task-config.js` to `html:false,` and delete the `html` object in `config/path-config.json`.
 
 In order to have BrowserSync to start watching your templates folder use the [`files`](https://browsersync.io/docs/options#option-files) option in the `browserSync` object in `config/task-config.js`. By default Craft uses templates from `craft/templates`. An example of watching the files within this directory: 
-    files: "./craft/templates/**/*"
+    files: ["./craft/templates/**/*"]
 
 #### Static file functionality
 If you'd like to use Blendid's [static task](https://github.com/vigetlabs/gulp-starter/tree/blendid#static) to transfer files untouched into a directory create a subdirectory in `dyn/` and set your the static destination object to match. Since Blendid will be leaving the files in the `parent/` directory alone I usually just delete this object from `path-config.json` and set the `static` object to false in `task-config.js`.
