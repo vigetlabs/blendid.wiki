@@ -45,7 +45,7 @@ Set the stylesheets destination object as `"dest": "css:` .
 Since Craft handles images and Blendid only copies these files from one directory to another by default you can safely set the `images` object in `task-config.js` to `false` and delete the `images` object from the `path-config.json`.
 
 #### Fonts:
-Blendid simply copies the font files from the configured source into the destination directory. If you'd like to use this functionality create a `fonts` subdirectory in your `dyn` director and set the `dest` object accordingly. Otherwise, delete the object in `path-config.json` and set the fonts object in `task-config.json` to false. 
+Blendid simply copies the font files from the configured source into the destination directory. If you'd like to use this functionality create a `fonts` subdirectory in your `dyn` directory and set the `dest` object accordingly. Otherwise, delete the object in `path-config.json` and set the fonts object in `task-config.json` to false. 
 
 #### Icons:
 If you'd like to use Blendid's icon processing functionality create an `icons` subdirectory in the `dyn` directory and set the destination to `"dest": "icons". Otherwise, delete the `icons` object in `path-config.json` and set the `icons` object in `task-config.json` to false. 
