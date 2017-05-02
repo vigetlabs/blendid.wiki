@@ -20,27 +20,27 @@ After the previous steps, your folder structure should look like this:
 CraftSite
     |-- config
     |   |-- path-config.json
-    |   `-- task-config.js
+    |   |-- task-config.js
     |-- craft
     |   |-- app
     |   |-- config
     |   |-- plugins
     |       |-- gulprev
     |   |-- storage
-    |   `-- templates
+    |   |-- templates
     |-- public (after compiling assets)
     |   |-- assets
     |   |   |-- fonts
     |   |   |-- images (icons end up here too)
     |   |   |-- javascripts
-    |   |   `-- stylesheets
-    |   `-- Other Craft Files We Don't Want To Clobber...
-    `-- src
+    |   |   |-- stylesheets
+    |   |-- Other Craft Files We Don't Want To Clobber...
+    |-- src
         |-- fonts
         |-- icons
         |-- images
         |-- javascripts
-        `-- stylesheets
+        |-- stylesheets
 
 
 ## Blendid Customization Considerations:
