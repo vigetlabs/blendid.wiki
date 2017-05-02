@@ -17,6 +17,8 @@ You will still need to:
 - Use the `gulp_rev` Twig filter to convert file paths to versioned file paths
 
 After the previous steps, your folder structure should look like this:
+
+```
 CraftSite
     |-- config
     |   |-- path-config.json
@@ -41,7 +43,7 @@ CraftSite
         |-- images
         |-- javascripts
         |-- stylesheets
-
+```
 
 ## Blendid Customization Considerations:
 Upon running `yarn run blendid` Blendid will clobber the contents of the destination directory set in the `dest` object in your `config/path-config.json` file, which by default is set to the `public/assets/` directory. Since Craft uses `public` to store some files, it is *not advised* that you change your destination directory to `/public`, so that those Craft-specific files do not get, well, clobbered.
