@@ -4,5 +4,4 @@
 - [[What is Node?]]
 - [[What is npm?]]
 - [[What is package.json?]]
-- [[What is Browserify?]]
 - [[What is Gulp?]]
