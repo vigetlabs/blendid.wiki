@@ -3,7 +3,7 @@ If you would like to take advantage of [HTTP/2 multiplexing](https://stackoverfl
 Javascript will function similarly, only importing the necessary scripts on a per-module basis.
 
 #### To Use HTTP/2 Upgrade
-After running line 3 ( `yarn run blendid -- init` ) run:
+After running `yarn run blendid -- init` run:
 
 ```bash
 yarn run blendid -- http2-upgrade
