@@ -1,5 +1,3 @@
-***
-
 <a href="http://code.viget.com">
   <img src="http://code.viget.com/github-banner.png" alt="Code At Viget">
 </a>
