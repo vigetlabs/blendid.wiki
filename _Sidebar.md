@@ -1,4 +1,4 @@
-* [Recommended Setup](/vigetlabs/blendid/wiki/Recommended-Setup)
+* [[Recommended Setup|Recommended Setup]]
 * [Configuration](/vigetlabs/blendid/wiki/Configuration)
 * [Commands](/vigetlabs/blendid/wiki/Commands)
 * [FAQ](/vigetlabs/blendid/wiki/FAQ)
