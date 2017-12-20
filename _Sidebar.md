@@ -4,3 +4,4 @@
 * [[FAQ|FAQ]]
 * [[HTTP/2|HTTP2]]
 * [[Craft Setup|Craft Setup]]
+* [[Rails Setup|Rails-Setup]]
